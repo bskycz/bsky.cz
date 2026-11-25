@@ -2,6 +2,7 @@
 import { defineConfig, passthroughImageService } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import tailwindcss from '@tailwindcss/vite';
+import { unified } from '@astrojs/markdown-remark';
 
 // Markdown plugins
 import links from './src/markdown/links.js';
@@ -12,8 +13,9 @@ const site = "https://bsky.cz";
 
 export default defineConfig({
 	site,
+	compressHTML: true,
 	markdown: {
-		remarkPlugins: [links, youtube, bluesky]
+		processor: unified({ remarkPlugins: [links, youtube, bluesky] })
 	},
 	image: {
 		service: passthroughImageService(),
@@ -50,10 +52,10 @@ export default defineConfig({
 			},
 			sidebar: [
 				{label: 'Domů', link: '/'},
-				{label: 'Nástroje', collapsed: false, autogenerate: {directory: 'nastroje', collapsed: true}},
-				{label: 'Vysvětlujeme', collapsed: false, autogenerate: {directory: 'definice', collapsed: true}},
-				{label: 'Návody', collapsed: false, autogenerate: {directory: 'navody', collapsed: true}},
-				{label: 'Naše projekty', collapsed: false, autogenerate: {directory: 'projekty', collapsed: true}},
+				{label: 'Nástroje', collapsed: false, items: [{autogenerate: {directory: 'nastroje', collapsed: true}}]},
+				{label: 'Vysvětlujeme', collapsed: false, items: [{autogenerate: {directory: 'definice', collapsed: true}}]},
+				{label: 'Návody', collapsed: false, items: [{autogenerate: {directory: 'navody', collapsed: true}}]},
+				{label: 'Naše projekty', collapsed: false, items: [{autogenerate: {directory: 'projekty', collapsed: true}}]},
 				{label: 'O nás', link: '/o-nas'},
 			],
 		}),

@@ -14,10 +14,9 @@ const pages = Object.fromEntries(
 
 // @see https://github.com/withastro/docs/blob/main/src/pages/open-graph/%5B...path%5D.ts
 export const {getStaticPaths, GET} = await OGImageRoute({
-	param: 'path',
 	pages: pages,
 	getSlug(_, page: (typeof pages)[string]) {
-		return page.id.replace(/\..+$/, '.webp');
+		return page.id.replace(/\..+$/, '') + '.webp';
 	},
 	getImageOptions: async (_, {data}: (typeof pages)[string]): Promise<OGImageOptions> => {
 		return {
