@@ -10,6 +10,8 @@ Podobně jako Spotify Wrapped, i Bluesky Wrapped vám na konci roku shrne vaše 
 
 https://blueskywrapped.madebyolof.com/
 
+Letošní rok si můžete shrnout také v nástroji [Bluesky Wrap 2026](https://theblue.social/tools/bluesky-wrap-2026) od TheBlue.social. Ukáže vaše nejúspěšnější příspěvky, nejpoužívanější hashtag a emoji a jaký jste typ přispěvatele. Je zdarma, stačí se přihlásit e-mailem a připojit svůj účet Bluesky. U velmi aktivních účtů může shrnutí zachytit jen část roku.
+
 ## Kroužky a skupiny
 
 Hodně oblíbenou kratochvílí jsou kroužky a skupiny, které čas od času zaplaví celý Bluesky.
