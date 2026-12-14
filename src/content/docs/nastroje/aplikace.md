@@ -47,8 +47,9 @@ Webová aplikace BlueView je jednoduchý nástroj umožňující procházení ve
 
 ### [Veto](https://ve2.app/)
 
-Veto je bezplatná webová čtečka, ve které můžete procházet veřejné příspěvky na Bluesky bez přihlášení
-a skrýt opakující se příspěvky, aniž byste museli přestat sledovat jejich autory.
+Veto je bezplatná webová čtečka veřejných příspěvků na Bluesky. Když různí lidé vyjádří podobný názor
+jinými slovy, může Veto takové příspěvky odložit k pozdější kontrole. Změna se týká jen vašeho kanálu
+ve čtečce.
 
 ## Ostatní
 
